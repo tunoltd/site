@@ -2,33 +2,72 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-    <style>
-      body, html {
-        padding: 0;
-        margin: 0;
-      }
-      .app {
-        width: 100%;
-        min-height: 100vh;
-        display: -webkit-box;
-        display: -ms-flexbox;
-        display: flex;
-        -webkit-box-pack: center;
-        -ms-flex-pack: center;
-        justify-content: center;
-        -webkit-box-align: center;
-        -ms-flex-align: center;
-        align-items: center;
-      }
-    </style>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Tuno Ltd is a small independent studio building software products.">
     <title>Tuno Ltd</title>
+    <link rel="icon" href="tuno.png">
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <div class="app">
-      <img src="tuno.png" alt="Tuno Ltd" />
-    </div>
+    <header class="hero">
+      <img class="logo" src="tuno.png" alt="Tuno" width="320" height="110">
+      <p class="tagline">An independent studio building software products.</p>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#open-source">Open source</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Coflow</h3>
+            <p>Our newest product, currently in active development.</p>
+            <a class="link" href="https://coflow.app">coflow.app &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>CollectMedia</h3>
+            <p>Collect and organise your media in one place.</p>
+            <a class="link" href="https://collectmedia.app">collectmedia.app &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>WIPSound</h3>
+            <p>Share and get feedback on work-in-progress music.</p>
+            <a class="link" href="https://wipsound.vercel.app">wipsound.vercel.app &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>SmartShop</h3>
+            <p>Smarter tools for Shopify merchants.</p>
+            <span class="soon">Coming soon</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="open-source">
+        <h2>Open source</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>emoji-mart-native</h3>
+            <p>One component to pick them all. An emoji picker for React Native.</p>
+            <a class="link" href="https://github.com/tunoltd/emoji-mart-native">View on GitHub &rarr;</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>Find us on <a href="https://github.com/tunoltd">GitHub</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Tuno Ltd</p>
+    </footer>
   </body>
 </html>
